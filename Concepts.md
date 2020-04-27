@@ -54,7 +54,7 @@ In the event a user loses all data on all devices, their data could be at least 
 
 Because user data must first leave a user's device via a peer connection before it can reach the network at large, some level of mutual presence must be achieved before content is seen by others. Redundant devices or conventional commodity servers could be utilized to increase the chance of mutual presence. The chance also increases as a user's network grows and users utilize the app more frequently.
 
-Users could also choose a "present only" mode, where content can only be accessed when that user is online. This could perhaps be available for specific subsets of content (channels).
+Users could also choose a "present only" mode, where content can only be accessed when that user is online. This could perhaps be available for specific subsets of content (channels). Or, as a starting point, this could be a good novelty for an MVP.
 
 ## Relationships and Content Transferral
 
